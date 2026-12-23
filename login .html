@@ -3,9 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>login</title>
+    <title>connexion</title>
 </head>
 <body>
     
+    <main class="page-login">
+
+        <section class="presentation">
+
+            <span class="badge">Propulsé pae le portail Campus </span>
+            <h1>Gérer votre cursus en tourte simplicité</h1>
+            
+            <section class="presentation">
+                <ul>
+                    <li>
+                        <h2>Curcus Accademique</h2>
+                        <p>suiver votre progression, inscription et dossier adm en temps réel. </p>
+                    </li>
+                    <li>
+                        <h2>Déliberation &amp; Notes</h2>
+                        <p>Acceder a vos résultat d'examens et proces verbaux sécueisés</p>
+
+                    </li>
+                    <li>
+                        <h2>Relevés &amp; Coupons</h2>
+                        <p>Génération automatiqyue des Relevés des notes et coupons annuels. </p>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="connexion">
+                <h2>Connectez-vous à votre espace </h2>
+
+                <form action="dashbord.html" method="get">
+                    <label for="email">identifiant ou email </label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="mpd">Mot de passe</label>
+                    <input type="password" id="mpd" name="mpd" required>
+
+                    <div class="option">
+                        <div>
+                            <input type="checkbox" id="rester" name="rester">
+                            <label for="rester">Rester connecté</label>
+                        </div>
+                        <a href="#">Mot de pass oublié ?</a>
+                    </div>
+
+                    <button type="submit">Acceder à mon espace</button>
+
+                </form>
+
+                <p>ou</p>
+                <a href="#">Cree un compte étudiant</a>
+                <p>Suivre le cours d'un professeur</p>
+            </section>
+        </section>
+
+    </main>
 </body>
 </html>
