@@ -1,65 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>connexion</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion - Portail Campus</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
-    <main class="page-login">
+  <main class="page-login">
 
-        <section class="presentation">
+    <section class="presentation">
+      <span class="badge">Propulsé par Portail Campus</span>
+      <h1>Gérez votre cursus en toute simplicité.</h1>
 
-            <span class="badge">Propulsé pae le portail Campus </span>
-            <h1>Gérer votre cursus en tourte simplicité</h1>
-            
-            <section class="presentation">
-                <ul>
-                    <li>
-                        <h2>Curcus Accademique</h2>
-                        <p>suiver votre progression, inscription et dossier adm en temps réel. </p>
-                    </li>
-                    <li>
-                        <h2>Déliberation &amp; Notes</h2>
-                        <p>Acceder a vos résultat d'examens et proces verbaux sécueisés</p>
+      <ul>
+        <li>
+          <h2>Cursus Académique</h2>
+          <p>Suivez votre progression, inscriptions et dossiers administratifs en temps réel.</p>
+        </li>
+        <li>
+          <h2>Délibérations &amp; Notes</h2>
+          <p>Accédez à vos résultats d'examens et procès-verbaux sécurisés.</p>
+        </li>
+        <li>
+          <h2>Relevés &amp; Coupons</h2>
+          <p>Génération automatique de relevés de notes et coupons annuels.</p>
+        </li>
+      </ul>
+    </section>
 
-                    </li>
-                    <li>
-                        <h2>Relevés &amp; Coupons</h2>
-                        <p>Génération automatiqyue des Relevés des notes et coupons annuels. </p>
-                    </li>
-                </ul>
-            </section>
+    <section class="connexion">
+      <h2>Connectez-vous à votre espace</h2>
 
-            <section class="connexion">
-                <h2>Connectez-vous à votre espace </h2>
+      <form action="dashboard.html" method="get">
+        <label for="email">Identifiant ou Email</label>
+        <input type="email" id="email" name="email" required>
 
-                <form action="dashbord.html" method="get">
-                    <label for="email">identifiant ou email </label>
-                    <input type="email" id="email" name="email" required>
+        <label for="mdp">Mot de passe</label>
+        <input type="password" id="mdp" name="mdp" required>
 
-                    <label for="mpd">Mot de passe</label>
-                    <input type="password" id="mpd" name="mpd" required>
+        <div class="options">
+          <div>
+            <input type="checkbox" id="rester" name="rester">
+            <label for="rester">Rester connecté</label>
+          </div>
+          <a href="#">Mot de passe oublié ?</a>
+        </div>
 
-                    <div class="option">
-                        <div>
-                            <input type="checkbox" id="rester" name="rester">
-                            <label for="rester">Rester connecté</label>
-                        </div>
-                        <a href="#">Mot de pass oublié ?</a>
-                    </div>
+        <button type="submit">Accéder à mon espace</button>
+      </form>
 
-                    <button type="submit">Acceder à mon espace</button>
+      <p style="text-align: center;">ou</p>
+      <a href="#">Créer un compte étudiant</a>
+      <p>Pour suivre les cours d'un professeur</p>
+    </section>
 
-                </form>
-
-                <p>ou</p>
-                <a href="#">Cree un compte étudiant</a>
-                <p>Suivre le cours d'un professeur</p>
-            </section>
-        </section>
-
-    </main>
+  </main>
 </body>
 </html>

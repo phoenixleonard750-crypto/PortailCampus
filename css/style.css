@@ -1,0 +1,94 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1f2937;
+    background-color: #f3f6fb;
+    line-height: 1.5;  /* met les espacement entre les paragraphe */
+}
+
+
+a{
+    color: #1d8fd0;
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+
+/* ===============panneau gauche================ */
+
+.presentation {
+  background-color: #47b0e3;
+  color: white;
+  padding: 40px;
+}
+
+.badge{
+    display: inline-block;
+    background-color: #f7931e;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 999px;
+
+}
+
+.presentation h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 24px 0;
+}
+
+.presentation li {
+    margin-bottom: 20px;
+}
+
+.connexion{
+    /* background-color: white; */
+    padding: 40px;
+}
+
+
+label{
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background-color: #eef4fb;
+    margin-bottom: 18px;
+}
+
+.options label {
+    display: inline;
+    font-weight: 400;
+}
+
+button{
+    width: 100%;
+    padding: 14px;
+    background-color: #f7931e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    /* cursor: pointer; */
+}
+
+button:hover{
+    background-color: #e07f0b;
+}
