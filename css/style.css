@@ -119,3 +119,95 @@ a:hover{
     align-items: center;
     margin-bottom: 20px;
 }
+
+
+
+.app{
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar{
+    width: 260px;
+    background-color: white;
+    padding: 24px;
+    border-right: 1px solid #e5e7eb;
+}
+
+
+.logo{
+    color: #1d8fd0;
+    margin-bottom: 32px;
+}
+
+
+.sidebar ul{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px 16px;
+    border-radius: 10px;
+    color: #374151;
+    font-weight: 600;
+}
+
+
+.sidebar a:hover{
+    background-color: #eef4fb;
+}
+
+.sidebar a.actif {
+    background-color: #f7931e;
+    color: white;
+}
+
+
+.contenu{
+    flex: 1;
+
+}
+
+.topbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: white;
+    border-bottom: #e5e7eb;
+}
+
+
+.utilisateur {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+}
+
+
+.avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #1d8fd0;
+    color: white;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+main {
+    padding: 32px;
+
+}
+
+
+
