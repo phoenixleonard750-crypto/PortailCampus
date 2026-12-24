@@ -86,9 +86,36 @@ button{
     border-radius: 10px;
     font-size: 16px;
     font-weight: 700;
-    /* cursor: pointer; */
+    cursor: pointer;
 }
 
 button:hover{
     background-color: #e07f0b;
+}
+
+a:hover{
+    color: red;
+}
+
+.page-login{
+    display: flex;
+    min-height: 100vh;
+}
+
+.presentation{
+    flex: 1;
+}
+
+.connexion{
+    width: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
 }
