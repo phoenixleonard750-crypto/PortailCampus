@@ -23,13 +23,13 @@ button:hover {
 body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #1f2937;
-    background-color: #f3f6fb;
+    background-color: var(--fond);
     line-height: 1.5;  /* met les espacement entre les paragraphe */
 }
 
 
 a{
-    color: #1d8fd0;
+    color: var(--bleu);
     text-decoration: none;
 }
 
@@ -41,14 +41,14 @@ ul{
 /* ===============panneau gauche================ */
 
 .presentation {
-  background-color: #47b0e3;
+  background-color: var(--bleu-clair);
   color: white;
   padding: 40px;
 }
 
 .badge{
     display: inline-block;
-    background-color: #f7931e;
+    background-color: var(--orange);
     color: white;
     font-size: 12px;
     font-weight: 700;
@@ -96,7 +96,7 @@ input[type="email"], input[type="password"] {
 form button{
     width: 100%;
     padding: 14px;
-    background-color: #f7931e;
+    background-color: var(--orange);
     color: white;
     border: none;
     border-radius: 10px;
@@ -106,7 +106,7 @@ form button{
 }
 
 button:hover{
-    background-color: #e07f0b;
+    background-color:var(--orange-fonce);
 }
 
 .page-login{
@@ -143,12 +143,12 @@ button:hover{
     width: 260px;
     background-color: white;
     padding: 24px;
-    border-right: 1px solid #e5e7eb;
+    border-right: 1px solid var(--bordure);
 }
 
 
 .logo{
-    color: #1d8fd0;
+    color: var(--bleu);
     margin-bottom: 32px;
 }
 
@@ -174,7 +174,7 @@ button:hover{
 }
 
 .sidebar a.actif {
-    background-color: #f7931e;
+    background-color: var(--orange);
     color: white;
 }
 
@@ -190,7 +190,7 @@ button:hover{
     align-items: center;
     padding: 16px 32px;
     background-color: white;
-    border-bottom: #e5e7eb;
+    border-bottom: var(--bordure);
 }
 
 
@@ -206,7 +206,7 @@ button:hover{
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background-color: #1d8fd0;
+    background-color: var(--bleu);
     color: white;
     font-weight: 700;
     display: flex;
@@ -236,7 +236,7 @@ main {
     background-color: white;
     padding: 20px;
     border-radius: 16px;
-    border: 1px solid #e5e7eb;
+    border: 1px solid var(--bordure);
     box-shadow: var(--ombre);
 }
 
@@ -263,7 +263,7 @@ main {
 }
 
 .stat-label {
-     color: #6b7280;
+     color: var(--gris-texte);
      font-size: 13px;
      text-transform: uppercase;
      margin-top: 4px;
@@ -306,7 +306,7 @@ main {
 .info-label{
     font-size: 12px;
     font-weight: 700;
-    color: #6b7280;
+    color: var(--gris-texte);
     text-transform: uppercase;
     margin-bottom: 4px;
 }
