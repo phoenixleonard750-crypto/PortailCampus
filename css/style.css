@@ -380,3 +380,8 @@ main {
     height: 8px;
     
 }
+
+.progression {
+    height: 8px;
+    background-color: var(--bordure);
+}

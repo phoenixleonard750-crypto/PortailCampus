@@ -1,63 +1,77 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>profil-portail_campus</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Profil - Portail Campus</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="app">
-            <nav class="sidebar">
-                <h2 class="logo">portail Campus</h2>
 
-                <ul>
-                    <li><a href="dashbord.html" >Dashbord </a></li>
-                    <li><a href="profil.html" class="actif">Mon profil</a></li>
-                    <li><a href="communiques.html">communiqués</a></li>
-                </ul>
-            </nav>
+  <div class="app">
 
+    <!-- ===== SIDEBAR ===== -->
+    <nav class="sidebar">
+      <h2 class="logo">Portail Campus</h2>
+      <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="profil.html" class="actif">Mon Profil</a></li>
+        <li><a href="communiques.html">Communiqués</a></li>
+      </ul>
+    </nav>
 
-            <div class="contenu">
-                <header class="topbar">
-                    <span>Annéé 2025-2026</span>
-                    <div class="utilisateur">
-                        <div class="avatar">LM</div>
-                        <span>MUTOMBO KALAMBAYI LEONARD</span>
-                    </div>
-                </header>
+    <!-- ===== CONTENU ===== -->
+    <div class="contenu">
 
-                <main>
-                    <section class="infos">
-                        <div class="info">
-                            <p class="info-label">Nom</p>
-                            <p class="info-valeur">MUTOMBO</p>
-                        </div>
-                        <div class="info">
-                            <p class="info-label">Post-nom</p>
-                            <p class="info-valeur">KALAMBAYI</p>
-                        </div>
-                        <div class="info">
-                            <p class="info-label">Prénom</p>
-                            <p class="info-valeur">LEONARD</p>
-                        </div>
-                        <!-- ajoute Sexe, Téléphone, Email sur le même modèle -->
-                        <div class="info">
-                            <p class="info-label">Sexe</p>
-                            <p class="info-valeur">M</p>
-                        </div>
-                        <div class="info">
-                            <p class="info-label">Téléphone</p>
-                            <p class="info-valeur">0969597365</p>
-                        </div>
-                        <div class="info">
-                            <p class="info-label">Email</p>
-                            <p class="info-valeur">phoenixleonard750@gmail.com</p>
-                        </div>
-                        </section>
-                </main>
-            </div>
-       </div>
+      <header class="topbar">
+        <span>Année 2025-2026</span>
+        <div class="utilisateur">
+          <div class="avatar">LM</div>
+          <span>MUTOMBO KALAMBAYI LEONARD</span>
+        </div>
+      </header>
+
+      <main>
+        <h1>Mon Profil</h1>
+        <p>Consultez vos informations</p>
+
+        <a href="#" class="btn btn-secondaire">Modifier</a>
+
+        <section class="infos">
+          <div class="info">
+            <p class="info-label">Nom</p>
+            <p class="info-valeur">MUTOMBO</p>
+          </div>
+
+          <div class="info">
+            <p class="info-label">Post-nom</p>
+            <p class="info-valeur">Non défini</p>
+          </div>
+
+          <div class="info">
+            <p class="info-label">Prénom</p>
+            <p class="info-valeur">LEONARD</p>
+          </div>
+
+          <div class="info">
+            <p class="info-label">Sexe</p>
+            <p class="info-valeur">Masculin</p>
+          </div>
+
+          <div class="info">
+            <p class="info-label">Téléphone</p>
+            <p class="info-valeur">Non défini</p>
+          </div>
+
+          <div class="info">
+            <p class="info-label">Email</p>
+            <p class="info-valeur">phoenixleonard750@gmail.com</p>
+          </div>
+        </section>
+      </main>
+
+    </div> <!-- fin .contenu -->
+  </div>   <!-- fin .app -->
+
 </body>
 </html>
