@@ -1,48 +1,80 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashbord</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Communiqués - Portail Campus</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-       <div class="app">
-            <nav class="sidebar">
-                <h2 class="logo">portail Campus</h2>
 
-                <ul>
-                    <li><a href="dashbord.html" >Dashbord </a></li>
-                    <li><a href="profil.html" class="">Mon profil</a></li>
-                    <li><a href="communiques.html" class="actif">communiqués</a></li>
-                </ul>
-            </nav>
+  <div class="app">
 
+    <!-- ===== SIDEBAR ===== -->
+    <nav class="sidebar">
+      <h2 class="logo">Portail Campus</h2>
+      <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="profil.html">Mon Profil</a></li>
+        <li><a href="communiques.html" class="actif">Communiqués</a></li>
+      </ul>
+    </nav>
 
-            <div class="contenu">
-                <header class="topbar">
-                    <span>Annéé 2025-2026</span>
-                    <div class="utilisateur">
-                        <div class="avatar">LM</div>
-                        <span>MUTOMBO KALAMBAYI LEONARD</span>
-                    </div>
-                </header>
+    <!-- ===== CONTENU ===== -->
+    <div class="contenu">
 
-                <main>
-                    <article class="communique">
-                        <div class="communique-entete">
-                            <span class="tag tag-info">Programmation Web 2</span>
-                        </div>
-                        <div class="communique-corps">
-                            <span class="tag tag-urgent">Urgent</span>
-                            <h3>Examen de rattrapage</h3>
-                            <p>Rendez-vous lundi à 9h en salle B12.</p>
-                        </div>
-                        </article>
-                
-                
-                </main>
+      <header class="topbar">
+        <span>Année 2025-2026</span>
+        <div class="utilisateur">
+          <div class="avatar">LM</div>
+          <span>MUTOMBO KALAMBAYI LEONARD</span>
+        </div>
+      </header>
+
+      <main>
+        <h1>Mes communiqués de cours</h1>
+        <p>Restez informé des annonces importantes de vos enseignants.</p>
+
+        <section class="stats">
+          <article class="stat-card">
+            <div class="stat-icone bleu">📢</div>
+            <div>
+              <p class="stat-valeur">1</p>
+              <p class="stat-label">Total</p>
             </div>
-       </div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-icone orange">✉️</div>
+            <div>
+              <p class="stat-valeur">1</p>
+              <p class="stat-label">Non lus</p>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-icone rouge">⚠️</div>
+            <div>
+              <p class="stat-valeur">1</p>
+              <p class="stat-label">Urgents</p>
+            </div>
+          </article>
+        </section>
+
+        <article class="communique">
+          <div class="communique-entete">
+            <span class="tag tag-info">Programmation Web 2</span>
+          </div>
+          <div class="communique-corps">
+            <span class="tag tag-urgent">Urgent</span>
+            <h3>Examen de rattrapage</h3>
+            <p>Rendez-vous lundi à 9h en salle B12.</p>
+          </div>
+        </article>
+      </main>
+
+    </div> <!-- fin .contenu -->
+  </div>   <!-- fin .app -->
+
 </body>
 </html>
