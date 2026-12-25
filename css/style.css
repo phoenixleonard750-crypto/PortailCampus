@@ -11,7 +11,7 @@
   --ombre: 0 4px 14px rgba(0, 0, 0, 0.06);
 }
 
-button:hover {
+form button:hover {
   background-color: var(--orange-fonce);
 }
 *{
@@ -316,73 +316,67 @@ main {
 }
 
 
-
-
-
-
-
-
-
-
+/* ===== COMPOSANTS : boutons ===== */
 .btn {
-    display: inline-block;
-    padding: 12px 12px;
-    border: none;
-    border-radius: 999px;
-    font-weight: 700;
-    cursor: pointer;
-    /* transition: transform 0.2s, background-color 0.2s;*/
-    transition: transform 0.2s, background-color 0.2s;
+  display: inline-block;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
 }
 
 .btn:hover {
-    transform: translateY(-3px);
+  transform: translateY(-2px);
+  text-decoration: none;
 }
 
+.btn-primaire   { background-color: var(--bleu); color: white; }
+.btn-secondaire { background-color: white; color: var(--bleu); border: 1px solid var(--bleu); }
 
-.btn-primaire {background-color: var(--bleu); color: white;}
-
-.btn-secondaire {background-color: white; color: var(--bleu); border: 1px solid var(--bleu);}
-
-
-.tag{
-    display: inline-block;
-    padding: 4px 12px;
-    border-radius: 999px;
-    font-size: 12px;
-    font-weight: 700;
-
+/* ===== COMPOSANTS : badges ===== */
+.tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
 }
 
-.tag-urgent{
-    background-color: #fee2e2;
-    color: #b91c1c;
+.tag-urgent { background-color: #fee2e2; color: #b91c1c; }
+.tag-info   { background-color: #fef3c7; color: #b45309; }
+
+/* ===== COMPOSANTS : carte de communiqué ===== */
+.communique {
+  width: 320px;
+  background-color: white;
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+  overflow: hidden;
 }
 
-.tag-info{
-    background-color: #fef3c7;
-    color: #b45309;
-}
-
-
-.communique{
+.communique {
     width: 320px;
-    background-color: white;
+    background-color: white ;
     border-radius: var(--rayon);
-    box-shadow: var(--ombre);
+    box-shadow: var(var(--ombre));
     overflow: hidden;
-
 }
 
-.communique-entete{
+.communique-entete {
     height: 130px;
-    padding: 16px;display: flex;
+    padding: 16px;
+    display: flex;
     align-items: flex-end;
-    background: linear-gradient(135desg, var(--bleu-clair), var(--orange));
-
-
+    background: linear-gradient(135deg, var(--bleu-clair), var(--orange));
 }
 
 .communique-corps {
     padding: 20px;
+}
+
+.preogression {
+    height: 8px;
+    
 }
